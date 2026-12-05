@@ -7,7 +7,7 @@ import androidx.recyclerview.widget.RecyclerView
 import androidx.recyclerview.widget.LinearLayoutManager
 import android.os.Bundle
 import androidx.appcompat.app.AppCompatActivity
-
+import androidx.appcompat.app.AlertDialog
 class MainActivity : AppCompatActivity() {
     private lateinit var edtMaQuay: EditText
     private lateinit var edtHoTen: EditText
@@ -16,6 +16,7 @@ class MainActivity : AppCompatActivity() {
     private lateinit var adapter: TheLuotAdapter
     private val danhSach = mutableListOf<TheLuot>()
     private var boDemMa_2213 = 0
+    private var maDangChon_2213: String? = null
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_main)
@@ -26,7 +27,9 @@ class MainActivity : AppCompatActivity() {
 
         val rvThe = findViewById<RecyclerView>(R.id.rvThe)
         val btnThem = findViewById<Button>(R.id.btnThem)
-        adapter = TheLuotAdapter(danhSach) { }
+        adapter = TheLuotAdapter(danhSach) { ma ->
+            chonThe_2213(ma)
+        }
         rvThe.layoutManager = LinearLayoutManager(this)
         rvThe.adapter = adapter
         btnThem.setOnClickListener { themThe_2213() }
@@ -55,5 +58,24 @@ class MainActivity : AppCompatActivity() {
         edtSoLuot.text.clear()
         edtHoTen.error = null
         edtSoLuot.error = null
+    }
+    private fun chonThe_2213(ma: String) {
+        maDangChon_2213 = ma
+        val the = danhSach.firstOrNull { it.maThe_2213 == ma } ?: return
+        txtDangChon.text = "Đang chọn: ${the.maThe_2213}" +
+                " · ${the.hoTen_2213} · ${the.soLuot_2213} lượt"
+        hienChiTiet_2213(the)
+    }
+    private fun hienChiTiet_2213(the: TheLuot) {
+        val noiDung = "Mã thẻ: ${the.maThe_2213}\n" +
+                "Họ tên: ${the.hoTen_2213}\n" +
+                "Lượt gốc: ${the.soLuot_2213}\n" +
+                "Tên viết tắt: ${the.tenVietTat_2213}\n" +
+                "Nhóm: ${the.nhomLuot_2213}"
+        AlertDialog.Builder(this)
+            .setTitle("Chi tiết thẻ")
+            .setMessage(noiDung)
+            .setPositiveButton("Đóng", null)
+            .show()
     }
 }
