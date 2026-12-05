@@ -13,9 +13,14 @@ class MainActivity : AppCompatActivity() {
     private lateinit var edtHoTen: EditText
     private lateinit var edtSoLuot: EditText
     private lateinit var txtDangChon: TextView
+    private lateinit var edtMaDich: EditText
+    private lateinit var edtSoXuLy: EditText
+    private lateinit var edtGhiChu: EditText
+    private lateinit var txtTong: TextView
     private lateinit var adapter: TheLuotAdapter
     private val danhSach = mutableListOf<TheLuot>()
     private var boDemMa_2213 = 0
+
     private var maDangChon_2213: String? = null
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -33,6 +38,13 @@ class MainActivity : AppCompatActivity() {
         rvThe.layoutManager = LinearLayoutManager(this)
         rvThe.adapter = adapter
         btnThem.setOnClickListener { themThe_2213() }
+        edtMaDich = findViewById(R.id.edtMaDich)
+        edtSoXuLy = findViewById(R.id.edtSoXuLy)
+        edtGhiChu = findViewById(R.id.edtGhiChu)
+        txtTong = findViewById(R.id.txtTong)
+        val btnXuLy = findViewById<Button>(R.id.btnXuLy)
+        btnXuLy.setOnClickListener { chuyenLuot_2213() }
+        capNhatTong_2213()
     }
 
     private fun themThe_2213() {
@@ -54,6 +66,7 @@ class MainActivity : AppCompatActivity() {
         )
         danhSach.add(the)
         adapter.notifyItemInserted(danhSach.size - 1)
+        capNhatTong_2213()
         edtHoTen.text.clear()
         edtSoLuot.text.clear()
         edtHoTen.error = null
@@ -77,5 +90,20 @@ class MainActivity : AppCompatActivity() {
             .setMessage(noiDung)
             .setPositiveButton("Đóng", null)
             .show()
+    }
+    private fun capNhatTong_2213() {
+        val tongCo = danhSach.sumOf { it.hienCo_2213 }
+        val tongGd = danhSach.sumOf { it.soGiaoDichDi_2213 }
+        txtTong.text = "Tổng lượt hiện có: $tongCo · " +
+                "Tổng giao dịch đi: $tongGd"
+    }
+    private fun hienDangChon_2213() {
+        val the = danhSach.firstOrNull {
+            it.maThe_2213 == maDangChon_2213
+        } ?: return
+        txtDangChon.text = "Đang chọn: ${the.maThe_2213} · " +
+                "${the.hoTen_2213} · Gốc ${the.soLuot_2213} · " +
+                "Có ${the.hienCo_2213} · Giảm ${the.daGiam_2213} · " +
+                "Nhận ${the.daNhan_2213} · Ghi chú: ${the.ghiChu_2213}"
     }
 }

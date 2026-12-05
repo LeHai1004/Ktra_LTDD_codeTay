@@ -33,6 +33,29 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:text="Thêm" />
+    <EditText
+        android:id="@+id/edtMaDich"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Mã thẻ đích"
+        android:inputType="text" />
+    <EditText
+        android:id="@+id/edtSoXuLy"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Số lượt đích nhận"
+        android:inputType="text" />
+    <EditText
+        android:id="@+id/edtGhiChu"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Ghi chú 3-40 ký tự"
+        android:inputType="text" />
+    <Button
+        android:id="@+id/btnXuLy"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Chuyển lượt" />
 
     <TextView
         android:id="@+id/txtDangChon"
@@ -40,6 +63,12 @@
         android:layout_height="wrap_content"
         android:padding="8dp"
         android:text="Chưa chọn thẻ nào" />
+
+    <TextView
+        android:id="@+id/txtTong"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="8dp" />
 
     <androidx.recyclerview.widget.RecyclerView
         android:id="@+id/rvThe"
