@@ -106,4 +106,30 @@ class MainActivity : AppCompatActivity() {
                 "Có ${the.hienCo_2213} · Giảm ${the.daGiam_2213} · " +
                 "Nhận ${the.daNhan_2213} · Ghi chú: ${the.ghiChu_2213}"
     }
+
+    private fun chuyenLuot_2213() {
+        val nguon = danhSach.firstOrNull {
+            it.maThe_2213 == maDangChon_2213
+        }
+        val maDich = edtMaDich.text.toString().chuanHoaTen_2213()
+        val dich = danhSach.firstOrNull { it.maThe_2213 == maDich }
+        val q = edtSoXuLy.text.toString().trim().toIntOrNull() ?: 0
+        val ghiChu = edtGhiChu.text.toString().chuanHoaTen_2213()
+        if (nguon == null || dich == null) return
+        nguon.hienCo_2213 -= q + 1
+        nguon.daGiam_2213 += q + 1
+        nguon.soGiaoDichDi_2213++
+        dich.hienCo_2213 += q
+        dich.daNhan_2213 += q
+        nguon.ghiChu_2213 = ghiChu
+        dich.ghiChu_2213 = ghiChu
+        adapter.notifyDataSetChanged()
+        hienDangChon_2213()
+        capNhatTong_2213()
+        edtSoXuLy.text.clear()
+        edtGhiChu.text.clear()
+        edtMaDich.error = null
+        edtSoXuLy.error = null
+        edtGhiChu.error = null
+    }
 }

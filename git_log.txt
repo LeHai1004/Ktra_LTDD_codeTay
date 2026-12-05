@@ -1,0 +1,318 @@
+﻿================================================================================
+                   FDT AGENT - LOCAL GIT COMMIT LOG HISTORY                     
+================================================================================
+ExportedAt: 2026-12-05 02:04:50 UTC
+
+--- CONTRIBUTORS SUMMARY ---
+18	LÊ HOÀNG HẢI (2415053122213) <2415053122213@fdt.ute.udn.vn>
+
+--- MACHINE READABLE COMMITS ---
+COMMIT_ROW|2431c1f875032bb598608805183a978b31039a18|2431c1f|LÊ HOÀNG HẢI (2415053122213)|2415053122213@fdt.ute.udn.vn|LÊ HOÀNG HẢI (2415053122213)|2415053122213@fdt.ute.udn.vn|2026-12-05T09:04:49+07:00|FDT Agent Auto-Commit [09:04:49]: Tự động sao lưu commit trước khi nộp bài
+COMMIT_ROW|2ac2b2612c1cd665871b89234e4ec563826e46b3|2ac2b26|LÊ HOÀNG HẢI (2415053122213)|2415053122213@fdt.ute.udn.vn|LÊ HOÀNG HẢI (2415053122213)|2415053122213@fdt.ute.udn.vn|2026-12-05T09:00:44+07:00|FDT Agent Autosave [09:00:44]: Tự động sao lưu tiến độ làm bài định kỳ
+COMMIT_ROW|8286e95a6291316cd72f1329310d36f4d9fd8780|8286e95|LÊ HOÀNG HẢI (2415053122213)|2415053122213@fdt.ute.udn.vn|LÊ HOÀNG HẢI (2415053122213)|2415053122213@fdt.ute.udn.vn|2026-12-05T08:55:43+07:00|FDT Agent Autosave [08:55:43]: Tự động sao lưu tiến độ làm bài định kỳ
+COMMIT_ROW|ffcc664b5e547a85c2ee0f650b182a91ff71f948|ffcc664|LÊ HOÀNG HẢI (2415053122213)|2415053122213@fdt.ute.udn.vn|LÊ HOÀNG HẢI (2415053122213)|2415053122213@fdt.ute.udn.vn|2026-12-05T08:44:04+07:00|fix
+COMMIT_ROW|c270c60219e94e250155fe2f21bc4c4c47aae199|c270c60|LÊ HOÀNG HẢI (2415053122213)|2415053122213@fdt.ute.udn.vn|LÊ HOÀNG HẢI (2415053122213)|2415053122213@fdt.ute.udn.vn|2026-12-05T08:40:40+07:00|FDT Agent Autosave [08:40:40]: Tự động sao lưu tiến độ làm bài định kỳ
+COMMIT_ROW|5838f0344a86e4eff4e357303498d1d52176b8b6|5838f03|LÊ HOÀNG HẢI (2415053122213)|2415053122213@fdt.ute.udn.vn|LÊ HOÀNG HẢI (2415053122213)|2415053122213@fdt.ute.udn.vn|2026-12-05T08:36:25+07:00|Moc 5: chon dong va dialog chi tiet
+COMMIT_ROW|34f58f6fee9fb5247de720909b958796fb2d5dfb|34f58f6|LÊ HOÀNG HẢI (2415053122213)|2415053122213@fdt.ute.udn.vn|LÊ HOÀNG HẢI (2415053122213)|2415053122213@fdt.ute.udn.vn|2026-12-05T08:35:40+07:00|FDT Agent Autosave [08:35:40]: Tự động sao lưu tiến độ làm bài định kỳ
+COMMIT_ROW|4010449771b9b3d920ae34491341d0e4dfab3629|4010449|LÊ HOÀNG HẢI (2415053122213)|2415053122213@fdt.ute.udn.vn|LÊ HOÀNG HẢI (2415053122213)|2415053122213@fdt.ute.udn.vn|2026-12-05T08:35:03+07:00|Moc 4: nut Them va validate
+COMMIT_ROW|589aeac8ff3677f51085084caf7578c5329baa64|589aeac|LÊ HOÀNG HẢI (2415053122213)|2415053122213@fdt.ute.udn.vn|LÊ HOÀNG HẢI (2415053122213)|2415053122213@fdt.ute.udn.vn|2026-12-05T08:30:38+07:00|FDT Agent Autosave [08:30:38]: Tự động sao lưu tiến độ làm bài định kỳ
+COMMIT_ROW|ddf321b26b1a908924b181b9574a2a3d520541ce|ddf321b|LÊ HOÀNG HẢI (2415053122213)|2415053122213@fdt.ute.udn.vn|LÊ HOÀNG HẢI (2415053122213)|2415053122213@fdt.ute.udn.vn|2026-12-05T08:27:06+07:00|Moc 3: adapter va hien thi danh sach
+COMMIT_ROW|cf0c79e2d92b6419e174b2efa1a8549bdeecabb3|cf0c79e|LÊ HOÀNG HẢI (2415053122213)|2415053122213@fdt.ute.udn.vn|LÊ HOÀNG HẢI (2415053122213)|2415053122213@fdt.ute.udn.vn|2026-12-05T08:25:36+07:00|FDT Agent Autosave [08:25:36]: Tự động sao lưu tiến độ làm bài định kỳ
+COMMIT_ROW|4f8469237049ad962e952fb8f8876ea9515b894b|4f84692|LÊ HOÀNG HẢI (2415053122213)|2415053122213@fdt.ute.udn.vn|LÊ HOÀNG HẢI (2415053122213)|2415053122213@fdt.ute.udn.vn|2026-12-05T08:23:21+07:00|Moc 2: model, extension va helper
+COMMIT_ROW|1697172388a76d0e8b5db93c94acdf33f195dcd2|1697172|LÊ HOÀNG HẢI (2415053122213)|2415053122213@fdt.ute.udn.vn|LÊ HOÀNG HẢI (2415053122213)|2415053122213@fdt.ute.udn.vn|2026-12-05T08:20:34+07:00|FDT Agent Autosave [08:20:34]: Tự động sao lưu tiến độ làm bài định kỳ
+COMMIT_ROW|4d851b596f4dbef1c0c71590dc444a652ba04009|4d851b5|LÊ HOÀNG HẢI (2415053122213)|2415053122213@fdt.ute.udn.vn|LÊ HOÀNG HẢI (2415053122213)|2415053122213@fdt.ute.udn.vn|2026-12-05T08:16:43+07:00|Moc 1: giao dien activity_main va lien ket view
+COMMIT_ROW|c3e2595facb3840d8bd721464c6b5c3cccd3e477|c3e2595|LÊ HOÀNG HẢI (2415053122213)|2415053122213@fdt.ute.udn.vn|LÊ HOÀNG HẢI (2415053122213)|2415053122213@fdt.ute.udn.vn|2026-12-05T08:15:34+07:00|FDT Agent Autosave [08:15:34]: Tự động sao lưu tiến độ làm bài định kỳ
+COMMIT_ROW|8b177e0131f52ae3304993c796e8937260cadb8a|8b177e0|LÊ HOÀNG HẢI (2415053122213)|2415053122213@fdt.ute.udn.vn|LÊ HOÀNG HẢI (2415053122213)|2415053122213@fdt.ute.udn.vn|2026-12-05T08:10:34+07:00|FDT Agent Autosave [08:10:34]: Tự động sao lưu tiến độ làm bài định kỳ
+COMMIT_ROW|5a7f0d4c16e8650cc58f4753297af8dde58d458f|5a7f0d4|LÊ HOÀNG HẢI (2415053122213)|2415053122213@fdt.ute.udn.vn|LÊ HOÀNG HẢI (2415053122213)|2415053122213@fdt.ute.udn.vn|2026-12-05T08:05:32+07:00|FDT Agent Autosave [08:05:32]: Tự động sao lưu tiến độ làm bài định kỳ
+COMMIT_ROW|80b3e7ae2540fd55fcb6143df7170a0a9269869f|80b3e7a|LÊ HOÀNG HẢI (2415053122213)|2415053122213@fdt.ute.udn.vn|LÊ HOÀNG HẢI (2415053122213)|2415053122213@fdt.ute.udn.vn|2026-12-05T08:01:06+07:00|FDT Agent: Initialized local project repository
+
+--- DETAILED COMMIT HISTORY WITH FILE STATS ---
+commit 2431c1f875032bb598608805183a978b31039a18
+Author:     LÊ HOÀNG HẢI (2415053122213) <2415053122213@fdt.ute.udn.vn>
+AuthorDate: Sat Dec 5 09:04:49 2026 +0700
+Commit:     LÊ HOÀNG HẢI (2415053122213) <2415053122213@fdt.ute.udn.vn>
+CommitDate: Sat Dec 5 09:04:49 2026 +0700
+
+    FDT Agent Auto-Commit [09:04:49]: Tự động sao lưu commit trước khi nộp bài
+
+ app/src/main/java/com/ute/app_hai/MainActivity.kt  | 28 +++++++++++++++++++++
+ app/src/main/java/com/ute/app_hai/TheLuot.kt       |  7 +++++-
+ .../main/java/com/ute/app_hai/TheLuotAdapter.kt    |  8 +++++-
+ app/src/main/res/layout/activity_main.xml          | 29 ++++++++++++++++++++++
+ app/src/main/res/layout/item_the.xml               |  5 ++++
+ 5 files changed, 75 insertions(+), 2 deletions(-)
+
+commit 2ac2b2612c1cd665871b89234e4ec563826e46b3
+Author:     LÊ HOÀNG HẢI (2415053122213) <2415053122213@fdt.ute.udn.vn>
+AuthorDate: Sat Dec 5 09:00:44 2026 +0700
+Commit:     LÊ HOÀNG HẢI (2415053122213) <2415053122213@fdt.ute.udn.vn>
+CommitDate: Sat Dec 5 09:00:44 2026 +0700
+
+    FDT Agent Autosave [09:00:44]: Tự động sao lưu tiến độ làm bài định kỳ
+
+ app/src/main/res/layout/activity_main.xml | 2 +-
+ app/src/main/res/layout/item_the.xml      | 5 +++++
+ 2 files changed, 6 insertions(+), 1 deletion(-)
+
+commit 8286e95a6291316cd72f1329310d36f4d9fd8780
+Author:     LÊ HOÀNG HẢI (2415053122213) <2415053122213@fdt.ute.udn.vn>
+AuthorDate: Sat Dec 5 08:55:43 2026 +0700
+Commit:     LÊ HOÀNG HẢI (2415053122213) <2415053122213@fdt.ute.udn.vn>
+CommitDate: Sat Dec 5 08:55:43 2026 +0700
+
+    FDT Agent Autosave [08:55:43]: Tự động sao lưu tiến độ làm bài định kỳ
+
+ app/src/main/java/com/ute/app_hai/TheLuot.kt |  7 ++++++-
+ app/src/main/res/layout/activity_main.xml    | 29 ++++++++++++++++++++++++++++
+ 2 files changed, 35 insertions(+), 1 deletion(-)
+
+commit ffcc664b5e547a85c2ee0f650b182a91ff71f948
+Author:     LÊ HOÀNG HẢI (2415053122213) <2415053122213@fdt.ute.udn.vn>
+AuthorDate: Sat Dec 5 08:44:04 2026 +0700
+Commit:     LÊ HOÀNG HẢI (2415053122213) <2415053122213@fdt.ute.udn.vn>
+CommitDate: Sat Dec 5 08:44:04 2026 +0700
+
+    fix
+
+ app/src/main/res/layout/activity_main.xml | 1 -
+ app/src/main/res/layout/item_the.xml      | 1 +
+ 2 files changed, 1 insertion(+), 1 deletion(-)
+
+commit c270c60219e94e250155fe2f21bc4c4c47aae199
+Author:     LÊ HOÀNG HẢI (2415053122213) <2415053122213@fdt.ute.udn.vn>
+AuthorDate: Sat Dec 5 08:40:40 2026 +0700
+Commit:     LÊ HOÀNG HẢI (2415053122213) <2415053122213@fdt.ute.udn.vn>
+CommitDate: Sat Dec 5 08:40:40 2026 +0700
+
+    FDT Agent Autosave [08:40:40]: Tự động sao lưu tiến độ làm bài định kỳ
+
+ app/src/main/java/com/ute/app_hai/MainActivity.kt | 23 ++++++++++++++++++++++-
+ app/src/main/res/layout/activity_main.xml         |  1 -
+ app/src/main/res/layout/item_the.xml              |  1 +
+ 3 files changed, 23 insertions(+), 2 deletions(-)
+
+commit 5838f0344a86e4eff4e357303498d1d52176b8b6
+Author:     LÊ HOÀNG HẢI (2415053122213) <2415053122213@fdt.ute.udn.vn>
+AuthorDate: Sat Dec 5 08:36:25 2026 +0700
+Commit:     LÊ HOÀNG HẢI (2415053122213) <2415053122213@fdt.ute.udn.vn>
+CommitDate: Sat Dec 5 08:36:25 2026 +0700
+
+    Moc 5: chon dong va dialog chi tiet
+
+ app/src/main/java/com/ute/app_hai/MainActivity.kt | 26 +++++++++++++++++++++--
+ 1 file changed, 24 insertions(+), 2 deletions(-)
+
+commit 34f58f6fee9fb5247de720909b958796fb2d5dfb
+Author:     LÊ HOÀNG HẢI (2415053122213) <2415053122213@fdt.ute.udn.vn>
+AuthorDate: Sat Dec 5 08:35:40 2026 +0700
+Commit:     LÊ HOÀNG HẢI (2415053122213) <2415053122213@fdt.ute.udn.vn>
+CommitDate: Sat Dec 5 08:35:40 2026 +0700
+
+    FDT Agent Autosave [08:35:40]: Tự động sao lưu tiến độ làm bài định kỳ
+
+ app/src/main/java/com/ute/app_hai/MainActivity.kt | 24 +++++------------------
+ 1 file changed, 5 insertions(+), 19 deletions(-)
+
+commit 4010449771b9b3d920ae34491341d0e4dfab3629
+Author:     LÊ HOÀNG HẢI (2415053122213) <2415053122213@fdt.ute.udn.vn>
+AuthorDate: Sat Dec 5 08:35:03 2026 +0700
+Commit:     LÊ HOÀNG HẢI (2415053122213) <2415053122213@fdt.ute.udn.vn>
+CommitDate: Sat Dec 5 08:35:03 2026 +0700
+
+    Moc 4: nut Them va validate
+
+ app/src/main/java/com/ute/app_hai/MainActivity.kt | 56 ++++++++++++++++-------
+ 1 file changed, 39 insertions(+), 17 deletions(-)
+
+commit 589aeac8ff3677f51085084caf7578c5329baa64
+Author:     LÊ HOÀNG HẢI (2415053122213) <2415053122213@fdt.ute.udn.vn>
+AuthorDate: Sat Dec 5 08:30:38 2026 +0700
+Commit:     LÊ HOÀNG HẢI (2415053122213) <2415053122213@fdt.ute.udn.vn>
+CommitDate: Sat Dec 5 08:30:38 2026 +0700
+
+    FDT Agent Autosave [08:30:38]: Tự động sao lưu tiến độ làm bài định kỳ
+
+ app/src/main/java/com/ute/app_hai/MainActivity.kt  | 39 +++++++++++++++++++++-
+ .../main/java/com/ute/app_hai/TheLuotAdapter.kt    | 13 +++++++-
+ app/src/main/res/layout/item_the.xml               | 20 +++++++++++
+ 3 files changed, 70 insertions(+), 2 deletions(-)
+
+commit ddf321b26b1a908924b181b9574a2a3d520541ce
+Author:     LÊ HOÀNG HẢI (2415053122213) <2415053122213@fdt.ute.udn.vn>
+AuthorDate: Sat Dec 5 08:27:06 2026 +0700
+Commit:     LÊ HOÀNG HẢI (2415053122213) <2415053122213@fdt.ute.udn.vn>
+CommitDate: Sat Dec 5 08:27:06 2026 +0700
+
+    Moc 3: adapter va hien thi danh sach
+
+ app/src/main/java/com/ute/app_hai/MainActivity.kt  |  7 +++++
+ .../main/java/com/ute/app_hai/TheLuotAdapter.kt    | 32 ++++++++++++++++++++++
+ app/src/main/res/layout/item_the.xml               | 20 ++++++++++++++
+ 3 files changed, 59 insertions(+)
+
+commit cf0c79e2d92b6419e174b2efa1a8549bdeecabb3
+Author:     LÊ HOÀNG HẢI (2415053122213) <2415053122213@fdt.ute.udn.vn>
+AuthorDate: Sat Dec 5 08:25:36 2026 +0700
+Commit:     LÊ HOÀNG HẢI (2415053122213) <2415053122213@fdt.ute.udn.vn>
+CommitDate: Sat Dec 5 08:25:36 2026 +0700
+
+    FDT Agent Autosave [08:25:36]: Tự động sao lưu tiến độ làm bài định kỳ
+
+ app/src/main/java/com/ute/app_hai/MainActivity.kt   |  7 +++++++
+ app/src/main/java/com/ute/app_hai/TheLuot.kt        | 13 +++++++++++++
+ app/src/main/java/com/ute/app_hai/TheLuotAdapter.kt | 21 +++++++++++++++++++++
+ 3 files changed, 41 insertions(+)
+
+commit 4f8469237049ad962e952fb8f8876ea9515b894b
+Author:     LÊ HOÀNG HẢI (2415053122213) <2415053122213@fdt.ute.udn.vn>
+AuthorDate: Sat Dec 5 08:23:21 2026 +0700
+Commit:     LÊ HOÀNG HẢI (2415053122213) <2415053122213@fdt.ute.udn.vn>
+CommitDate: Sat Dec 5 08:23:21 2026 +0700
+
+    Moc 2: model, extension va helper
+
+ app/src/main/java/com/ute/app_hai/TheLuot.kt | 35 ++++++++++++++++++++++++++++
+ 1 file changed, 35 insertions(+)
+
+commit 1697172388a76d0e8b5db93c94acdf33f195dcd2
+Author:     LÊ HOÀNG HẢI (2415053122213) <2415053122213@fdt.ute.udn.vn>
+AuthorDate: Sat Dec 5 08:20:34 2026 +0700
+Commit:     LÊ HOÀNG HẢI (2415053122213) <2415053122213@fdt.ute.udn.vn>
+CommitDate: Sat Dec 5 08:20:34 2026 +0700
+
+    FDT Agent Autosave [08:20:34]: Tự động sao lưu tiến độ làm bài định kỳ
+
+ app/src/main/java/com/ute/app_hai/TheLuot.kt | 22 ++++++++++++++
+ app/src/main/res/layout/activity_main.xml    | 43 +++++++++++++++++++++++++++-
+ 2 files changed, 64 insertions(+), 1 deletion(-)
+
+commit 4d851b596f4dbef1c0c71590dc444a652ba04009
+Author:     LÊ HOÀNG HẢI (2415053122213) <2415053122213@fdt.ute.udn.vn>
+AuthorDate: Sat Dec 5 08:16:43 2026 +0700
+Commit:     LÊ HOÀNG HẢI (2415053122213) <2415053122213@fdt.ute.udn.vn>
+CommitDate: Sat Dec 5 08:16:43 2026 +0700
+
+    Moc 1: giao dien activity_main va lien ket view
+
+ app/.gitignore                                     |   1 +
+ app/build.gradle.kts                               |  43 ++++
+ .../com/ute/app_hai/ExampleInstrumentedTest.kt     |  24 ++
+ app/src/main/AndroidManifest.xml                   |  26 +++
+ app/src/main/java/com/ute/app_hai/MainActivity.kt  |  30 +++
+ app/src/main/keepRules/rules.keep                  |  12 +
+ .../main/res/drawable/ic_launcher_background.xml   | 170 ++++++++++++++
+ .../main/res/drawable/ic_launcher_foreground.xml   |  30 +++
+ app/src/main/res/layout/activity_main.xml          |  50 ++++
+ app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml |   6 +
+ .../res/mipmap-anydpi-v26/ic_launcher_round.xml    |   6 +
+ app/src/main/res/mipmap-hdpi/ic_launcher.webp      | Bin 0 -> 1404 bytes
+ .../main/res/mipmap-hdpi/ic_launcher_round.webp    | Bin 0 -> 2898 bytes
+ app/src/main/res/mipmap-mdpi/ic_launcher.webp      | Bin 0 -> 982 bytes
+ .../main/res/mipmap-mdpi/ic_launcher_round.webp    | Bin 0 -> 1772 bytes
+ app/src/main/res/mipmap-xhdpi/ic_launcher.webp     | Bin 0 -> 1900 bytes
+ .../main/res/mipmap-xhdpi/ic_launcher_round.webp   | Bin 0 -> 3918 bytes
+ app/src/main/res/mipmap-xxhdpi/ic_launcher.webp    | Bin 0 -> 2884 bytes
+ .../main/res/mipmap-xxhdpi/ic_launcher_round.webp  | Bin 0 -> 5914 bytes
+ app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp   | Bin 0 -> 3844 bytes
+ .../main/res/mipmap-xxxhdpi/ic_launcher_round.webp | Bin 0 -> 7778 bytes
+ app/src/main/res/values-night/themes.xml           |   7 +
+ app/src/main/res/values/colors.xml                 |   5 +
+ app/src/main/res/values/strings.xml                |   3 +
+ app/src/main/res/values/themes.xml                 |   9 +
+ app/src/main/res/xml/backup_rules.xml              |  13 ++
+ app/src/main/res/xml/data_extraction_rules.xml     |  19 ++
+ .../test/java/com/ute/app_hai/ExampleUnitTest.kt   |  17 ++
+ build.gradle.kts                                   |   4 +
+ gradle.properties                                  |  19 ++
+ gradle/gradle-daemon-jvm.properties                |  12 +
+ gradle/libs.versions.toml                          |  24 ++
+ gradle/wrapper/gradle-wrapper.jar                  | Bin 0 -> 45457 bytes
+ gradle/wrapper/gradle-wrapper.properties           |   9 +
+ gradlew                                            | 251 +++++++++++++++++++++
+ gradlew.bat                                        |  94 ++++++++
+ local.properties                                   |  10 +
+ settings.gradle.kts                                |  27 +++
+ 38 files changed, 921 insertions(+)
+
+commit c3e2595facb3840d8bd721464c6b5c3cccd3e477
+Author:     LÊ HOÀNG HẢI (2415053122213) <2415053122213@fdt.ute.udn.vn>
+AuthorDate: Sat Dec 5 08:15:34 2026 +0700
+Commit:     LÊ HOÀNG HẢI (2415053122213) <2415053122213@fdt.ute.udn.vn>
+CommitDate: Sat Dec 5 08:15:34 2026 +0700
+
+    FDT Agent Autosave [08:15:34]: Tự động sao lưu tiến độ làm bài định kỳ
+
+ app/src/main/java/com/ute/app_hai/MainActivity.kt | 20 +++++++++++++++-----
+ app/src/main/res/layout/activity_main.xml         | 22 ++++++----------------
+ 2 files changed, 21 insertions(+), 21 deletions(-)
+
+commit 8b177e0131f52ae3304993c796e8937260cadb8a
+Author:     LÊ HOÀNG HẢI (2415053122213) <2415053122213@fdt.ute.udn.vn>
+AuthorDate: Sat Dec 5 08:10:34 2026 +0700
+Commit:     LÊ HOÀNG HẢI (2415053122213) <2415053122213@fdt.ute.udn.vn>
+CommitDate: Sat Dec 5 08:10:34 2026 +0700
+
+    FDT Agent Autosave [08:10:34]: Tự động sao lưu tiến độ làm bài định kỳ
+
+ app/src/main/res/layout/activity_main.xml | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit 5a7f0d4c16e8650cc58f4753297af8dde58d458f
+Author:     LÊ HOÀNG HẢI (2415053122213) <2415053122213@fdt.ute.udn.vn>
+AuthorDate: Sat Dec 5 08:05:32 2026 +0700
+Commit:     LÊ HOÀNG HẢI (2415053122213) <2415053122213@fdt.ute.udn.vn>
+CommitDate: Sat Dec 5 08:05:32 2026 +0700
+
+    FDT Agent Autosave [08:05:32]: Tự động sao lưu tiến độ làm bài định kỳ
+
+ app/.gitignore                                     |   1 +
+ app/build.gradle.kts                               |  43 ++++
+ .../com/ute/app_hai/ExampleInstrumentedTest.kt     |  24 ++
+ app/src/main/AndroidManifest.xml                   |  26 +++
+ app/src/main/java/com/ute/app_hai/MainActivity.kt  |  20 ++
+ app/src/main/keepRules/rules.keep                  |  12 +
+ .../main/res/drawable/ic_launcher_background.xml   | 170 ++++++++++++++
+ .../main/res/drawable/ic_launcher_foreground.xml   |  30 +++
+ app/src/main/res/layout/activity_main.xml          |  19 ++
+ app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml |   6 +
+ .../res/mipmap-anydpi-v26/ic_launcher_round.xml    |   6 +
+ app/src/main/res/mipmap-hdpi/ic_launcher.webp      | Bin 0 -> 1404 bytes
+ .../main/res/mipmap-hdpi/ic_launcher_round.webp    | Bin 0 -> 2898 bytes
+ app/src/main/res/mipmap-mdpi/ic_launcher.webp      | Bin 0 -> 982 bytes
+ .../main/res/mipmap-mdpi/ic_launcher_round.webp    | Bin 0 -> 1772 bytes
+ app/src/main/res/mipmap-xhdpi/ic_launcher.webp     | Bin 0 -> 1900 bytes
+ .../main/res/mipmap-xhdpi/ic_launcher_round.webp   | Bin 0 -> 3918 bytes
+ app/src/main/res/mipmap-xxhdpi/ic_launcher.webp    | Bin 0 -> 2884 bytes
+ .../main/res/mipmap-xxhdpi/ic_launcher_round.webp  | Bin 0 -> 5914 bytes
+ app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp   | Bin 0 -> 3844 bytes
+ .../main/res/mipmap-xxxhdpi/ic_launcher_round.webp | Bin 0 -> 7778 bytes
+ app/src/main/res/values-night/themes.xml           |   7 +
+ app/src/main/res/values/colors.xml                 |   5 +
+ app/src/main/res/values/strings.xml                |   3 +
+ app/src/main/res/values/themes.xml                 |   9 +
+ app/src/main/res/xml/backup_rules.xml              |  13 ++
+ app/src/main/res/xml/data_extraction_rules.xml     |  19 ++
+ .../test/java/com/ute/app_hai/ExampleUnitTest.kt   |  17 ++
+ build.gradle.kts                                   |   4 +
+ gradle.properties                                  |  19 ++
+ gradle/gradle-daemon-jvm.properties                |  12 +
+ gradle/libs.versions.toml                          |  24 ++
+ gradle/wrapper/gradle-wrapper.jar                  | Bin 0 -> 45457 bytes
+ gradle/wrapper/gradle-wrapper.properties           |   9 +
+ gradlew                                            | 251 +++++++++++++++++++++
+ gradlew.bat                                        |  94 ++++++++
+ local.properties                                   |  10 +
+ settings.gradle.kts                                |  27 +++
+ 38 files changed, 880 insertions(+)
+
+commit 80b3e7ae2540fd55fcb6143df7170a0a9269869f
+Author:     LÊ HOÀNG HẢI (2415053122213) <2415053122213@fdt.ute.udn.vn>
+AuthorDate: Sat Dec 5 08:01:06 2026 +0700
+Commit:     LÊ HOÀNG HẢI (2415053122213) <2415053122213@fdt.ute.udn.vn>
+CommitDate: Sat Dec 5 08:01:06 2026 +0700
+
+    FDT Agent: Initialized local project repository
+
+ .gitignore | 10 ++++++++++
+ 1 file changed, 10 insertions(+)
+
